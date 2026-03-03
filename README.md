@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Fahimeh 👋
 
-<!--
-**fhramez/fhramez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior Data Analyst | Learning Test Engineering  
+Based in the Netherlands 🇳🇱
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+I have a background in programming and data analysis.  
+Currently focusing on structured software testing, automation, and engineering-style documentation.
+
+I enjoy building well-organized technical projects with clear documentation and reproducible results.
+
+---
+
+## Technical Skills
+
+- Python
+- SQL / MySQL
+- Git & GitHub
+- Basic Automation Testing
+- Data Analysis
+
+---
+
+## Current Learning Path
+
+- Writing structured Test Plans
+- Practicing automation scripts in Python
+- Building test simulations
+- Improving version control workflow
+
+---
+
+## Goal
+
+To grow into a Test Engineer role by combining analytical thinking, structured testing, and technical documentation.
